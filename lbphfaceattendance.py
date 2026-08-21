@@ -1,8 +1,4 @@
-﻿#!/usr/bin/env python3
-"""
-FaceAttendanceLBPH_Enhanced (PART 1 of 3)
-Imports, configuration, helpers, LBPH recognizer compatibility and model save/load.
-"""
+
 
 import os
 import io
